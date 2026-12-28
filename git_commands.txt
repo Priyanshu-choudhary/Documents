@@ -57,3 +57,14 @@ git diff [source branch] [target branch}	                                     //
 4.ssh-add ~/.ssh/id_ed25519
 5.cat ~/.ssh/id_ed25519.pub
 6. pastIt on ------>github.com>>>>>>>>>settings>>>>>>>ssh and gpg>>>>>add new ssh
+
+
+
+for windows terminal (Run as administrative)-->
+
+ssh-keygen -t ed25519 -C "broyadi23@gmail.com"
+Get-Service ssh-agent | Set-Service -StartupType Automatic
+Start-Service ssh-agent
+ssh-add $env:USERPROFILE\.ssh\id_ed25519
+cat $env:USERPROFILE\.ssh\id_ed25519.pub
+
